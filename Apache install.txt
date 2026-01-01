@@ -1,0 +1,31 @@
+JEE:-Java EE (Enterprise Edition) is a platform used to develop enterprise-level web applications such as web services, servlets, and JSP.
+
+Steps to install:-
+1,Download JDK (Java Development Kit) from the official Oracle or OpenJDK website.
+2,Install the JDK by following the installation wizard.
+3,Set the JAVA_HOME environment variable.
+4,Add JAVA_HOME/bin to the system PATH.
+5,Verify installation using command:
+  java -version
+
+
+Apache Tomcat Server:-Apache Tomcat is an open-source web server and servlet container used to run Java web applications like Servlets and JSP.
+
+Steps to install Tomcat:-
+1,Download Apache Tomcat from the official Apache website.
+2,Extract the downloaded zip file.
+3,Set the CATALINA_HOME environment variable pointing to the Tomcat folder.
+4,Go to the bin folder inside Tomcat.
+5,Run:
+    startup.bat (Windows)
+    startup.sh (Linux/Mac)
+
+Verify Tomcat Installation:
+1,Open a web browser.
+2,Type: http://localhost:8080
+3,If Tomcat page appears, installation is successful.
+
+Relationship Between Java EE and Tomcat:-
+1,Java EE provides specifications for enterprise applications.
+2,Tomcat implements Servlet and JSP specifications of Java EE.
+3,Tomcat requires JDK to run Java web applications.
